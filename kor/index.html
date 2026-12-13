@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>[hidden]{display:none!important}img{max-width:100%}body{margin:0}</style>
+<title>둠스데이 아틀라스</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&family=JetBrains+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="/atlas.css">
+<div class="wrap">
+<header class="atlas-head">
+<div class="brand">
+<div class="logo-slot" id="logo-slot" hidden><img id="logo" alt="Logo"></div>
+<h1><span>둠스데이</span> 아틀라스</h1>
+</div>
+<p class="hint">캐릭터를 눌러 카드를 열어 보세요. 유니버스로 필터링해 지도를 정리하세요. Esc로 카드를 닫습니다.</p>
+<nav class="langs" aria-label="Idioma"><a href="/">ES</a> <a href="/en">EN</a> <a href="/kor" aria-current="page">KOR</a></nav>
+</header>
+<div class="map-shell">
+<div class="map-box">
+<div class="map-tools" id="filters" aria-label="유니버스로 필터링"></div>
+<div class="svg-scroll"><svg id="map" viewBox="0 0 1100 740" role="img" aria-label="유니버스별로 묶은 어벤져스: 둠스데이 캐릭터"></svg></div>
+<div class="legend" id="legend"></div>
+</div>
+</div>
+<span id="map-count" hidden></span>
+</div>
+<div class="scrim" id="scrim" hidden></div>
+<aside class="panel" id="panel" aria-live="polite" aria-hidden="true"></aside>
+<script src="/data-kor.js"></script>
+<script src="/atlas.js"></script>
+</body>
+</html>
